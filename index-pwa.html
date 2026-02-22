@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>SVT POCA CHECKER</title>
+
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#111111">
+<link rel="apple-touch-icon" href="icon-512.png">
+
+<style>
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#111}
+header{padding:16px;text-align:center;font-weight:bold;font-size:20px;border-bottom:1px solid #ddd}
+.main{padding:20px;text-align:center}
+button{padding:10px 16px;border:1px solid #111;background:#111;color:#fff;border-radius:8px;font-size:14px}
+</style>
+</head>
+<body>
+
+<header>SVT POCA CHECKER</header>
+
+<div class="main">
+<p>홈 화면에 추가하면 앱처럼 실행됩니다.</p>
+<button onclick="alert('앱 준비 완료 ✨')">테스트 버튼</button>
+</div>
+
+<script>
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('service-worker.js');
+}
+</script>
+
+</body>
+</html>
